@@ -9,15 +9,16 @@ I'm a first-year PhD student in Data Science at the [Courant Institute, New York
 My research interests lie in the intersection partial differential equations, operator learning, and computational physics. Currently I focus on the operator learning on complex geometries.
 
 ## News
+- **[Nov 2026]** Third Prize in Piano at the Swiss Music Competition.
 - **[Jul 2026]** Graduated from [Yuanpei College](https://yuanpei.pku.edu.cn/en/aboutyuanpei/collegeprofile/index.htm), [Peking University](https://english.pku.edu.cn/).
 - **[Jun 2026]** Invited talk at [YAMC, Tsinghua University](https://ymsc.tsinghua.edu.cn/en/) on my paper (2nd AI4Science Beijing Meetup).
 - **[May 2026]** *"TANTE: Time-Adaptive Operator Learning via Neural Taylor Expansion"* accepted by the [Journal of Computational Physics](https://doi.org/10.1016/j.jcp.2026.115041).
-- **[Feb 2026]** Admitted by [Courant Institute, New York University](https://cims.nyu.edu/) as a PhD student advised by Prof. [Zongyi Li](https://zongyi-li.github.io/).
 
 {% include_relative _includes/selected_publications.md %}
 {% include_relative _includes/publications.md %}
 
 ## Timeline
+- **[2026/02]** Admitted by NYU as a PhD student advised by Prof. Zongyi Li.
 - **[2025/11]** GRE Mathematics Subject Test: 930/990 (higher than 94% of test takers).
 - **[2025/09]** Joined the University of Pennsylvania as a research assistant (advised by Prof. *Paris Perdikaris*).
 - **[2025/09]** Posted *"GeoFunFlow: Geometric Function Flow Matching for Inverse Operator Learning over Complex Geometries"* on [arXiv](https://arxiv.org/abs/2509.24117v1).
