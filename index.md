@@ -9,7 +9,7 @@ I'm a first-year PhD student in Data Science at the [Courant Institute, New York
 My research interests lie in the intersection partial differential equations, operator learning, and computational physics. Currently I focus on the operator learning on complex geometries.
 
 ## News
-- **[Nov 2026]** Third Prize in Piano at the Swiss Music Competition.
+- **[Nov 2026]** Third Prize at the Swiss Music Competition as a pianist.
 - **[Jul 2026]** Graduated from [Yuanpei College](https://yuanpei.pku.edu.cn/en/aboutyuanpei/collegeprofile/index.htm), [Peking University](https://english.pku.edu.cn/).
 - **[Jun 2026]** Invited talk at [YAMC, Tsinghua University](https://ymsc.tsinghua.edu.cn/en/) on my paper (2nd AI4Science Beijing Meetup).
 - **[May 2026]** *"TANTE: Time-Adaptive Operator Learning via Neural Taylor Expansion"* accepted by the [Journal of Computational Physics](https://doi.org/10.1016/j.jcp.2026.115041).
