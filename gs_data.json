@@ -18,7 +18,7 @@
   ],
   "email_domain": "@nyu.edu",
   "homepage": "https://zwu88.github.io/",
-  "citedby": 24,
+  "citedby": 25,
   "publications": {
     "6aaQRzoAAAAJ:LPZeul_q3PIC": {
       "container_type": "Publication",
@@ -47,22 +47,22 @@
       },
       "filled": false,
       "author_pub_id": "6aaQRzoAAAAJ:eJXPG6dFmWUC",
-      "num_citations": 7,
+      "num_citations": 8,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18154905368663210644",
       "cites_id": [
         "18154905368663210644"
       ]
     }
   },
-  "citedby5y": 24,
+  "citedby5y": 25,
   "hindex": 2,
   "hindex5y": 2,
   "i10index": 1,
   "i10index5y": 1,
   "cites_per_year": {
     "2025": 5,
-    "2026": 18
+    "2026": 19
   },
-  "updated": "2026-11-18T20:44:09.022325Z",
+  "updated": "2026-12-20T07:41:06.317278Z",
   "status": "ok"
 }
